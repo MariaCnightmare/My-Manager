@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:45:44.377238+00:00",
+  "generated_at": "2026-12-04T10:27:34.281246+00:00",
   "repos": {
     "APIron-lab/CSV-Escape-Sanitize": {
       "repo": "APIron-lab/CSV-Escape-Sanitize",
@@ -31,13 +31,13 @@
     "APIron-lab/Encoding-Repair": {
       "repo": "APIron-lab/Encoding-Repair",
       "default_branch": "main",
-      "pushed_at": "2025-12-03T18:08:54Z",
-      "pushed_age_days": 365,
+      "pushed_at": "2026-12-04T03:15:47Z",
+      "pushed_age_days": 0,
       "html_url": "https://github.com/APIron-lab/Encoding-Repair",
       "branches": {
-        "total": 1,
-        "sampled": 1,
-        "active_7d": 0,
+        "total": 2,
+        "sampled": 2,
+        "active_7d": 1,
         "stale_30d": 1,
         "items": [
           {
@@ -45,6 +45,12 @@
             "sha": "870ec8b53b16",
             "date": "2025-12-03T18:08:50+00:00",
             "age_days": 365
+          },
+          {
+            "name": "dev-lambda-prep",
+            "sha": "f0890180944b",
+            "date": "2026-12-04T03:15:47+00:00",
+            "age_days": 0
           }
         ]
       },
@@ -161,7 +167,7 @@
             "name": "pages-site",
             "sha": "6eb030c47087",
             "date": "2026-02-16T04:01:28+00:00",
-            "age_days": 290
+            "age_days": 291
           }
         ]
       },
@@ -176,7 +182,7 @@
       "repo": "MariaCnightmare/CheckMechanic",
       "default_branch": "feat/bootstrap",
       "pushed_at": "2026-02-22T09:53:59Z",
-      "pushed_age_days": 284,
+      "pushed_age_days": 285,
       "html_url": "https://github.com/MariaCnightmare/CheckMechanic",
       "branches": {
         "total": 3,
@@ -188,19 +194,19 @@
             "name": "feat/bootstrap",
             "sha": "008c53550121",
             "date": "2026-02-22T09:53:40+00:00",
-            "age_days": 284
+            "age_days": 285
           },
           {
             "name": "feat/consent-token",
             "sha": "7a5471f8c36a",
             "date": "2026-02-18T09:44:21+00:00",
-            "age_days": 288
+            "age_days": 289
           },
           {
             "name": "feat/ui-polish-v2",
             "sha": "56abe4f33a79",
             "date": "2026-02-21T21:37:15+00:00",
-            "age_days": 284
+            "age_days": 285
           }
         ]
       },
@@ -248,7 +254,7 @@
       "repo": "MariaCnightmare/MariaCnightmare.github.io",
       "default_branch": "main",
       "pushed_at": "2026-11-13T07:53:38Z",
-      "pushed_age_days": 20,
+      "pushed_age_days": 21,
       "html_url": "https://github.com/MariaCnightmare/MariaCnightmare.github.io",
       "branches": {
         "total": 1,
@@ -260,7 +266,7 @@
             "name": "main",
             "sha": "5f209446b959",
             "date": "2026-11-13T07:53:37+00:00",
-            "age_days": 20
+            "age_days": 21
           }
         ]
       },
@@ -274,8 +280,8 @@
     "MariaCnightmare/My-Manager": {
       "repo": "MariaCnightmare/My-Manager",
       "default_branch": "main",
-      "pushed_at": "2026-12-02T16:28:35Z",
-      "pushed_age_days": 1,
+      "pushed_at": "2026-12-03T20:46:11Z",
+      "pushed_age_days": 0,
       "html_url": "https://github.com/MariaCnightmare/My-Manager",
       "branches": {
         "total": 1,
@@ -285,9 +291,9 @@
         "items": [
           {
             "name": "main",
-            "sha": "e796268eae10",
-            "date": "2026-12-02T16:28:34+00:00",
-            "age_days": 1
+            "sha": "2370c06eb0e4",
+            "date": "2026-12-03T20:46:10+00:00",
+            "age_days": 0
           }
         ]
       },
@@ -302,7 +308,7 @@
       "repo": "MariaCnightmare/O.U.G.I",
       "default_branch": "main",
       "pushed_at": "2026-02-23T21:25:04Z",
-      "pushed_age_days": 282,
+      "pushed_age_days": 283,
       "html_url": "https://github.com/MariaCnightmare/O.U.G.I",
       "branches": {
         "total": 0,
@@ -322,7 +328,7 @@
       "repo": "MariaCnightmare/Paperbox",
       "default_branch": "main",
       "pushed_at": "2026-11-28T10:04:07Z",
-      "pushed_age_days": 5,
+      "pushed_age_days": 6,
       "html_url": "https://github.com/MariaCnightmare/Paperbox",
       "branches": {
         "total": 2,
@@ -340,7 +346,7 @@
             "name": "migration/polis-paperbox-2026-11-28",
             "sha": "129048e45671",
             "date": "2026-11-28T10:04:05+00:00",
-            "age_days": 5
+            "age_days": 6
           }
         ]
       },
@@ -373,7 +379,7 @@
             "name": "feature/ui-group-centric",
             "sha": "38be3627cfb6",
             "date": "2026-02-11T02:08:28+00:00",
-            "age_days": 295
+            "age_days": 296
           }
         ]
       },
@@ -388,7 +394,7 @@
       "repo": "MariaCnightmare/ReportPlatform",
       "default_branch": "main",
       "pushed_at": "2026-10-05T02:13:42Z",
-      "pushed_age_days": 59,
+      "pushed_age_days": 60,
       "html_url": "https://github.com/MariaCnightmare/ReportPlatform",
       "branches": {
         "total": 3,
@@ -400,7 +406,7 @@
             "name": "main",
             "sha": "b7f9bc8296ba",
             "date": "2026-10-05T02:12:19+00:00",
-            "age_days": 59
+            "age_days": 60
           },
           {
             "name": "main-before-v1.6-20261002",
@@ -412,7 +418,7 @@
             "name": "report-platform-v1.6-golden",
             "sha": "48a974b07547",
             "date": "2026-10-02T08:21:43+00:00",
-            "age_days": 62
+            "age_days": 63
           }
         ]
       },
